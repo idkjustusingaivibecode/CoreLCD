@@ -1,0 +1,11 @@
+/target/
+/dist/
+/release/
+/backup*/
+*.log
+*.bak
+*.bat
+*.zip
+.env
+.DS_Store
+Thumbs.db

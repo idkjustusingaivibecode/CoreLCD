@@ -1,0 +1,7 @@
+#include <winuser.h>
+
+// CoreLCD application icon (multi-size 16..256 px)
+1 ICON "corelcd.ico"
+
+// Administrator execution manifest (requireAdministrator) for WinUSB & LhmReader
+1 RT_MANIFEST "../LCD-395.manifest"
